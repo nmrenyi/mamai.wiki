@@ -39,3 +39,5 @@ Welcome to the mamai wiki!
 2. For audio input, we use Whisper for text transcription?
 
 ## Refer to the Gemma 3n challenge for good ideas
+
+## Other problems in `_scratch/tofix.md`
