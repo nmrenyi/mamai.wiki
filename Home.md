@@ -24,6 +24,7 @@ Welcome to the mamai wiki!
 1. Find / Create the dataset to evaluate the answer quality.
 2. Evaluate the Swahili ability.
 3. Evaluate generation speed.
+4. Design test cases to let the real users test
 
 ## Documents
 1. Examine input documents quality
