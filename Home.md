@@ -4,13 +4,16 @@ Welcome to the mamai wiki!
 1. On device (offline) generation
 2. Quality response
 3. For nurses/midwives/pregnant women
-4. Swahili / English?
+4. Swahili and English support
 
 # Things to work on
+
+## Read the documents of tech4dev to be clear of the goals and work plan
 
 ## Setup
 1. Replace the initial download of 4.4G model files (see [issue #1](https://github.com/nmrenyi/mamai/issues/1))
 2. Fix the GPU starting failure on my Pixel 7.
+3. Support Swahili conversation
 
 ## Conversation
 1. Enable multi turn conversation
