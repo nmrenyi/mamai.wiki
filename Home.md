@@ -37,3 +37,5 @@ Welcome to the mamai wiki!
 ## Input modality
 1. Enable multimodality input (images, video, audio)
 2. For audio input, we use Whisper for text transcription?
+
+## Refer to the Gemma 3n challenge for good ideas
