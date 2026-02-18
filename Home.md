@@ -14,6 +14,8 @@ Welcome to the mamai wiki!
 
 ## Conversation
 1. Enable multi turn conversation
+2. Enable chat history
+3. Other chat features like ChatGPT/Claude app
 
 ## Evaluation
 1. Find / Create the dataset to evaluate the answer quality.
