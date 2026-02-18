@@ -1,5 +1,10 @@
 Welcome to the mamai wiki!
 
+# Goals
+1. On device (offline) generation
+2. Quality response
+3. For nurses/midwives/pregnant women
+4. Swahili / English?
 
 # Things to work on
 
