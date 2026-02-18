@@ -38,6 +38,8 @@ Welcome to the mamai wiki!
 1. Enable multimodality input (images, video, audio)
 2. For audio input, we use Whisper for text transcription?
 
+## Avoid user jail breaking with prompt engineering. Do the basic protection. Do not answer irrelevant questions.
+
 ## Refer to the Gemma 3n challenge for good ideas
 
 ## Other problems in `_scratch/tofix.md`
