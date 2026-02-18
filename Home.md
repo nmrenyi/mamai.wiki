@@ -10,6 +10,10 @@ Welcome to the mamai wiki!
 
 ## Setup
 1. Replace the initial download of 4.4G model files.
+    - Previous solutions from Gemma 3n impact challenge still use download at first
+        - Download from Huggingface directly, could be faster than private server? Needs to agree to Google terms.
+        - Enable resume downloading 
+        - Wakelock to protect the downloading from screen lock.
 2. Fix the GPU starting failure on my Pixel 7.
 
 ## Conversation
