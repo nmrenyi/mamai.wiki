@@ -1,5 +1,9 @@
 Welcome to the mamai wiki!
 
+# Target Group
+1. Midwives and nurses (definition? Applied to low risk pregnancy? What do they take care of and what they cannot take care of https://my.clevelandclinic.org/health/articles/22648-midwife)
+
+
 # Goals
 1. On device (offline) generation
 2. Quality response
